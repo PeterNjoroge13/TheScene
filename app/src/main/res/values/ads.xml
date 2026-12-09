@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Google's public AdMob TEST banner unit. Always shows a fake "Test Ad". Never swap in a real id. -->
+    <string name="admob_banner_test_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+</resources>

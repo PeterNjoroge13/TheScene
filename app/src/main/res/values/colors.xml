@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: deep "night out" indigo + Maryland-ish warm red accent -->
+    <color name="scene_primary">#4B2BD6</color>
+    <color name="scene_primary_dark">#2E1A8C</color>
+    <color name="scene_accent">#FF4D5E</color>
+    <color name="scene_gold">#FFC93C</color>
+    <color name="scene_background">#F6F4FB</color>
+    <color name="scene_surface">#FFFFFF</color>
+    <color name="scene_text">#1B1830</color>
+    <color name="scene_text_muted">#6B6785</color>
+    <color name="scene_chip_bg">#ECE8FB</color>
+    <color name="white">#FFFFFF</color>
+</resources>

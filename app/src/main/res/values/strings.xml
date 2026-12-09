@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">The Scene</string>
+    <string name="tagline">Everything happening on campus</string>
+    <string name="demo_mode">Demo mode (offline)</string>
+
+    <!-- Feed -->
+    <string name="filter_all">All</string>
+    <string name="filter_following">Following</string>
+    <string name="filter_saved">Saved</string>
+    <string name="post_event">Post event</string>
+    <string name="empty_all">Nothing on the calendar yet. Slide further ahead, or be the first to post something.</string>
+    <string name="empty_following">None of the orgs you follow have events in this window. Open an event and tap Follow.</string>
+    <string name="empty_saved">No saved events. Tap the bookmark on anything you want to go to.</string>
+    <string name="saved_toast">Saved</string>
+    <string name="unsaved_toast">Removed from saved</string>
+    <string name="load_demo">Load demo events</string>
+    <string name="demo_loaded">Demo events uploaded</string>
+    <plurals name="next_days">
+        <item quantity="one">Today and tomorrow</item>
+        <item quantity="other">Next %d days</item>
+    </plurals>
+    <plurals name="going_count">
+        <item quantity="one">%d going</item>
+        <item quantity="other">%d going</item>
+    </plurals>
+
+    <!-- Detail -->
+    <string name="free_food">FREE FOOD</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="follow">Follow</string>
+    <string name="following">Following</string>
+    <string name="going_no">I\'m going</string>
+    <string name="going_yes">You\'re going ✓</string>
+    <string name="send_to_friends">Send to friends</string>
+    <string name="add_to_calendar">Calendar</string>
+    <string name="directions">Directions</string>
+    <string name="share_with">Send to friends</string>
+    <string name="share_text">Want to go? %1$s, %2$s at %3$s. Found it on The Scene.</string>
+    <string name="no_app">No app on this phone can do that</string>
+
+    <!-- Create -->
+    <string name="create_title">Post an event</string>
+    <string name="event_title">Event title</string>
+    <string name="org_name">Organization</string>
+    <string name="location">Where</string>
+    <string name="description">Details (optional)</string>
+    <string name="category">Category</string>
+    <string name="duration">Length (minutes)</string>
+    <string name="free_food_question">Free food?</string>
+    <string name="pick_date">Pick a date</string>
+    <string name="pick_time">Start time</string>
+    <string name="selected_date">Date: %1$s</string>
+    <string name="post">Post to The Scene</string>
+    <string name="required">Required</string>
+    <string name="past_time">That time has already passed</string>
+    <string name="posted">Posted! It\'s live for everyone.</string>
+</resources>

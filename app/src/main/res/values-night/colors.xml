@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="scene_primary">#9C88FF</color>
+    <color name="scene_primary_dark">#2E1A8C</color>
+    <color name="scene_background">#121019</color>
+    <color name="scene_surface">#1E1B2A</color>
+    <color name="scene_text">#F1EFFA</color>
+    <color name="scene_text_muted">#A9A4C2</color>
+    <color name="scene_chip_bg">#2C2740</color>
+</resources>

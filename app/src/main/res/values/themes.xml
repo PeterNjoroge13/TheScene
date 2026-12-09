@@ -1,0 +1,24 @@
+<resources>
+    <style name="Theme.TheScene" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/scene_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/scene_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/scene_chip_bg</item>
+        <item name="colorPrimaryContainer">@color/scene_chip_bg</item>
+        <item name="android:colorBackground">@color/scene_background</item>
+        <item name="colorSurface">@color/scene_surface</item>
+        <item name="colorOnSurface">@color/scene_text</item>
+        <item name="colorOnSurfaceVariant">@color/scene_text_muted</item>
+        <!-- Bars sit on the dark toolbar color, so use light icons -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Scene.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/scene_primary_dark</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/scene_gold</item>
+        <item name="navigationIconTint">@color/white</item>
+    </style>
+</resources>
