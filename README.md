@@ -79,11 +79,7 @@ app/src/main/
 
 ## Team
 
-| Name | Role | Participation % |
-|---|---|---|
-| _TBD_ | | |
-| _TBD_ | | |
-| _TBD_ | | |
-| _TBD_ | | |
-
-The assignment requires participation percentages. Fill this in before submitting.
+- Oluwatoyin Olaniyi, 25%
+- Peter Njoroge, 25%
+- Oluwafemi Ogundahunsi, 25%
+- Jamal Bundu, 25%
